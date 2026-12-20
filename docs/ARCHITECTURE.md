@@ -33,6 +33,10 @@ flowchart TD
 
 These are conceptual responsibilities, not a claim that the source is divided into separate modules.
 
+## Reading order and print order
+
+The editor keeps pages in reading order. The spread preview shows which pages face each other. For print, imposition rearranges pages on a sheet so they appear in the intended sequence after folding. A digital export skips that step.
+
 ## Constraints and tradeoffs
 
 Local processing reduces deployment complexity. Browser memory limits can affect large photo collections; font availability, print scaling, margins and duplex behavior depend on the local environment. A physical proof is the final check for page order, legibility and alignment. Project files should be backed up and treated as potentially containing personal photographs. No independent security or cross-browser audit is claimed.
