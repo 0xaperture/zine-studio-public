@@ -1,0 +1,23 @@
+# Troubleshooting
+
+## Mobile photo picker will not open
+
+A preview can show the editor without allowing file selection. Save any work you can before closing the preview.
+
+1. Download the standalone HTML to a local folder such as Downloads.
+2. Choose **Open with** and select Chrome, Samsung Internet or another full browser that supports local HTML. Avoid file manager previews, OneDrive previews, in-app attachment viewers and document previews.
+3. Try adding one local photo. If the picker still does not appear, try another compatible browser and record the device, browser and Zine Studio version.
+
+## Other issues
+
+| Symptom | Suggested action |
+|---|---|
+| Save or export does not download | Download the app locally and open in full Chrome or Edge, not OneDrive/file-manager preview; check browser download permissions |
+| Large export fails | Try 300 or 150 DPI, lower JPEG quality or export fewer pages |
+| Font looks different | Check local font availability and fallback rendering |
+| Editor and print page counts differ | Editor counts logical pages; print counts imposed sides |
+| QR does not scan | Verify URL, size, contrast and printed proof |
+| Printed size differs | Select actual size (100%), correct paper and duplex settings |
+| Candidate layout is unsuitable | Keep and use the accepted v2.19.1 baseline; report device, browser, format and reproduction steps |
+
+Back up project files before switching versions. Do not publish project files containing private images or metadata.

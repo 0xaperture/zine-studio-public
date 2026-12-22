@@ -1,42 +1,26 @@
-# Architecture | Zine Studio
+# Architecture
 
-Version 2.7 · 0xAperture
-
-## Design approach
-
-A standalone HTML application uses browser-native HTML, CSS and JavaScript to combine editing, layout and output. No dedicated application server is required for the core workflow.
+Standalone HTML, CSS and JavaScript run in a full browser. No dedicated server is required for the core workflow. The diagram describes logical responsibilities, not separate deployed services.
 
 ```mermaid
 flowchart TD
- U[User] --> E[Editor controls]
- I[Local image files] --> S[Project state]
- E --> S
+ I[Local photos] --> S[Project state]
+ E[Responsive editor] <--> S
+ S <--> F[Local project file]
  S --> R[Page renderer]
- R --> V[Editor and spread previews]
- S --> P[Imposition and print preparation]
- P --> O[Browser print / PDF]
- S --> D[Digital export]
- S <--> F[Local project files]
+ R --> V[Canvas and thumbnails]
+ R --> P[Print imposition]
+ S --> C[Advisory preflight]
+ R --> X[Raster export]
+ P --> X
+ X --> Z[PNG JPEG ZIP]
+ X --> D[Direct raster PDF]
+ P --> B[Browser print]
+ R --> H[Digital HTML edition]
 ```
 
-## Logical components
+Project state holds metadata, ordered pages, photo layers, transforms, text, QR links and retained mini-zine pages. The renderer composes page content and spreads; imposition arranges pages for physical output. Direct PDF generation embeds rasterized pages with physical dimensions. Export uses browser rendering and local downloads. No API keys are required for the core workflow.
 
-| Component | Responsibility |
-|---|---|
-| Project state | Publication metadata, ordered pages, images and layout settings |
-| Editor | Page management, image transforms and text styling |
-| Renderer | Composes pages and editing previews |
-| Imposition | Arranges logical pages on printable sheets |
-| Print preparation | Assembles print layout and waits for images and fonts |
-| Export | Local project persistence and digital output |
-| QR generation | Creates printable links from supplied URLs |
+## Tradeoffs
 
-These are conceptual responsibilities, not a claim that the source is divided into separate modules.
-
-## Reading order and print order
-
-The editor keeps pages in reading order. The spread preview shows which pages face each other. For print, imposition rearranges pages on a sheet so they appear in the intended sequence after folding. A digital export skips that step.
-
-## Constraints and tradeoffs
-
-Local processing reduces deployment complexity. Browser memory limits can affect large photo collections; font availability, print scaling, margins and duplex behavior depend on the local environment. A physical proof is the final check for page order, legibility and alignment. Project files should be backed up and treated as potentially containing personal photographs. No independent security or cross-browser audit is claimed.
+Raster PDF text is not selectable. Fonts may depend on local availability. High-resolution exports consume memory; a 42-megapixel per-image guard is used. Browser download behavior, font rendering and printer scaling vary. Project and digital HTML files may contain embedded personal photographs. No independent security audit is claimed.

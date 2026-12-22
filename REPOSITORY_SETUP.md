@@ -1,9 +1,9 @@
-# GitHub setup
+# Updating the public showcase
 
-Suggested repository name: `zine-studio-showcase`
+Target: `0xaperture/zine-studio-public`. Suggested branch: `showcase-v2.20.1`.
 
-Suggested description: An offline-first photography zine design and publishing workspace by 0xAperture, combining creative layouts, print imposition and handmade publication workflows.
+Suggested description: Offline-first photography zine design and publishing workspace by 0xAperture — creative layouts, print preflight, high-resolution exports and handmade publications.
 
-Suggested topics: photography, zine, desktop-publishing, print-design, offline-first, portfolio, creative-tools
+Suggested topics: photography, zine, print-design, offline-first, creative-tools, portfolio.
 
-Upload the contents of this package to the repository root. GitHub automatically displays README.md. The relative documentation links will work without GitHub Pages. Keep the application HTML in a separate private repository if source distribution is not intended. Public showcase files can still be copied or forked; do not include confidential content.
+Extract the package, review the files, and copy the intended documentation and assets into the existing repository. Preserve unrelated files. Review the diff and scan for credentials, personal photographs, private URLs, project data and executable application files. Commit on the showcase branch, push and open a pull request for review. Do not force-push or rewrite history. Do not publish the application HTML, private source, project files or credentials. No repository changes are performed by this package.
