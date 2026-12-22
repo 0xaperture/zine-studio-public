@@ -1,34 +1,56 @@
 # 0xAperture | Zine Studio
 
+<img src="assets/zine-studio.png" alt="Zine Studio icon" width="96">
+
 **Create. Curate. Publish.**
 
 An offline-first photography publishing workspace for turning photographs and stories into printable, handmade zines.
 
-![Project status](https://img.shields.io/badge/status-personal%20project-555) ![Version](https://img.shields.io/badge/version-2.7-555) ![Platform](https://img.shields.io/badge/platform-browser-555)
+![Accepted release](https://img.shields.io/badge/accepted-v2.19.1-35694b) ![Release candidate](https://img.shields.io/badge/candidate-v2.20.1-b77932) ![Platform](https://img.shields.io/badge/platform-browser-555)
+
+## Getting started
+
+**Save the standalone HTML file to your device and open it in a full browser.** If you already have the app, use Chrome, Edge, Samsung Internet or another browser that supports local HTML files. This showcase contains documentation only.
+
+On mobile, a file manager, OneDrive, an in-app attachment viewer or a document preview may display the editor but block the photo picker. If tapping Add Photo does nothing, choose **Open with** and select a browser. See the [quickstart](docs/QUICKSTART.md) and [mobile troubleshooting](docs/TROUBLESHOOTING.md).
+
+**Release status.** v2.19.1 is the latest accepted version. The v2.20.1 candidate restores desktop controls below the canvas and keeps the unified Publish dock. [Acceptance checks](docs/VALIDATION.md) are pending.
 
 ## Why I built it
 
-Photography does not have to end on a screen. Zine Studio explores a more intentional way to curate photographs, pair them with words, and create something tangible. It brings layout, sequencing and print preparation into one workspace without requiring desktop publishing software.
+Photography does not have to end on a screen. Zine Studio brings together the creative process of curating photographs, sequencing a story, designing pages and producing something tangible. It is a personal project at the intersection of photography and engineering.
 
-## Available in v2.7
+## From photographs to publication
 
-- Standalone browser-based editor with local project save and open.
-- Drag, resize and rotate photographs; arrange images in multiple layouts.
-- Custom text layers, cover headings, captions, font choices and alignment.
-- Page sequencing, duplication and two-page layout previews.
-- QR codes for linking printed work to an online portfolio or story.
-- Print imposition, optional cut/fold guides and configurable safe margins.
-- Print/PDF and digital zine export.
+```mermaid
+flowchart TD
+ A[Select format] --> B[Curate photos]
+ B --> C[Design pages]
+ C --> D[Preflight]
+ D --> E[Publish]
+ E --> F[Print and fold]
+ E --> G[Share digitally]
+```
 
-## Supported formats
+- Local project save and reopen; standalone browser workspace.
+- Drag, resize, rotate, fit, fill and center photographs; non-destructive tonal adjustments.
+- Facing-page spreads with independent photo overlays, text and QR codes.
+- Format-aware thumbnails, retained pages when switching formats and integrated folding instructions.
+- Advisory print preflight, including estimated image DPI and paper requirements.
+- High-resolution PNG/JPEG exports, ZIP packaging and direct reader or print-edition PDFs.
+- Responsive desktop and mobile workspace; unified Publish dock in the current candidate.
+
+## Publication formats
 
 | Format | Finished page size |
 |---|---|
-| Mini zine | 2.75 × 4.25 in |
-| Quarter letter | 4.25 × 5.5 in |
-| Half letter | 5.5 × 8.5 in |
+| Mini-zine | 2.75 × 4.25 in |
+| Quarter Letter | 4.25 × 5.5 in |
+| Half Letter | 5.5 × 8.5 in |
 | A5 | 148 × 210 mm |
 | US Letter | 8.5 × 11 in |
+
+An eight-page mini-zine fits on one US Letter sheet. A four-page Half Letter booklet uses two printed sides of one duplex sheet.
 
 ## Make an eight-page mini zine
 
@@ -39,37 +61,16 @@ Start with one sheet of US Letter paper. Arrange the pages in reading order. The
 3. Print one side, make the center slit and fold using the [illustrated folding guide](docs/Folding_Guide.pdf).
 4. Read the folded copy from cover to cover. Check page order, caption placement and any QR code before printing more copies.
 
-## Workflow
-
-```mermaid
-flowchart TD
- A[Choose a format and import photos] --> B[Arrange pages and captions]
- B --> C[Save the editable project]
- C --> D[Preview spreads]
- D --> E[Export a digital zine]
- D --> F[Check print layout and save a PDF proof]
- F --> G[Print and assemble a test copy]
-```
-
 ## Documentation
 
-- [Architecture](docs/ARCHITECTURE.md)
-- [Feature overview and workflow](docs/FEATURES.md)
-- [Illustrated folding guide (PDF)](docs/Folding_Guide.pdf)
-- [Development history](CHANGELOG.md)
-- [Potential future enhancements](ROADMAP.md)
-
-## Print limitations
-
-Some fonts require local installation. Browser scaling and printer margins can affect alignment. Test one folded copy before printing a batch.
-
-## Planned improvements
-
-The [roadmap](ROADMAP.md) lists ideas under consideration, including image resolution warnings, reusable templates and font checks. These features have no scheduled release.
+- [Features](docs/FEATURES.md) · [Architecture](docs/ARCHITECTURE.md)
+- [Quickstart](docs/QUICKSTART.md) · [Publishing workflow](docs/PUBLISHING.md)
+- [Troubleshooting](docs/TROUBLESHOOTING.md) · [Folding guide (PDF)](docs/Folding_Guide.pdf)
+- [Release history](CHANGELOG.md) · [Validation](docs/VALIDATION.md) · [Roadmap](ROADMAP.md)
 
 ## Source availability
 
-This repository is a documentation and portfolio showcase, not a source-code distribution. The application HTML is intentionally not included. No open-source license is granted by this showcase.
+This repository is a portfolio showcase, not a download or source distribution. The application is intentionally excluded. No open-source license is granted by this showcase. Public documentation can still be copied or forked.
 
 ---
 **0xAperture** · Photography × Engineering

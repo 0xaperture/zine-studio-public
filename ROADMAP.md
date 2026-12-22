@@ -1,11 +1,12 @@
-# Potential future enhancements
+# Roadmap
 
-Ideas for evaluation, not committed release dates.
+| Milestone | Status |
+|---|---|
+| v2.20.1 workspace optimization | Acceptance pending |
+| v2.21 undo/redo | Planned |
+| v2.22 autosave and recovery | Planned |
+| v2.23 creative layout presets | Planned |
+| v2.24 quick-create workflow | Planned |
+| Installable PWA | Under consideration |
 
-- [ ] Automated print regression tests across formats.
-- [ ] Physical proof validation and printer calibration guidance.
-- [ ] Reusable editorial templates and publication presets.
-- [ ] Image resolution and print-quality warnings.
-- [ ] Improved project recovery and backup workflows.
-- [ ] Font availability checks and clearer fallback indicators.
-- [ ] Accessibility and keyboard navigation improvements.
+Future versions are proposals, not commitments. Validate each release before starting the next. Preserve project compatibility and offline operation.
