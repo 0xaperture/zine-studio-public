@@ -9,6 +9,6 @@
 | QR | URL-based QR codes, including bare-domain normalization |
 | Format switching | Retain inactive mini-zine pages and preserve covers |
 | Publishing | Preflight, folding guide, browser print, digital HTML, image and PDF exports |
-| Workspace | Responsive controls and thumbnails; unified Publish dock in v2.20.1 candidate |
+| Workspace | Responsive controls and thumbnails; unified Publish dock in v2.20.2 |
 
 Preflight warnings are advisory. Intentional blank pages, full-bleed designs and vintage low-resolution photographs remain creative choices.

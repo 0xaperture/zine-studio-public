@@ -4,7 +4,8 @@ Selected milestones; acceptance refers to reported user testing, not independent
 
 | Version | Changes | Status |
 |---|---|---|
-| 2.20.1 | Restored desktop controls below canvas; retained workspace optimizations | Candidate; acceptance pending |
+| 2.20.2 | Revised mini-zine print imposition and integrated folding diagram | Accepted; 8/8 mini-zine acceptance tests passed |
+| 2.20.1 | Restored desktop controls below canvas; retained workspace optimizations | Superseded candidate; acceptance not recorded |
 | 2.20 | Unified Publish dock, compact toolbar, collapsible panels | Superseded candidate |
 | 2.19.1 | Correct thumbnail aspect ratios and photo overlays on spreads | Accepted; 16/16 |
 | 2.19 | Direct reader and imposed PDF export | 19/19 PDF tests; superseded by 2.19.1 |

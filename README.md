@@ -6,15 +6,13 @@
 
 An offline-first photography publishing workspace for turning photographs and stories into printable, handmade zines.
 
-![Accepted release](https://img.shields.io/badge/accepted-v2.19.1-35694b) ![Release candidate](https://img.shields.io/badge/candidate-v2.20.1-b77932) ![Platform](https://img.shields.io/badge/platform-browser-555)
+![Accepted release](https://img.shields.io/badge/accepted-v2.20.2-35694b) ![Platform](https://img.shields.io/badge/platform-browser-555)
 
 ## Getting started
 
 **Save the standalone HTML file to your device and open it in a full browser.** If you already have the app, use Chrome, Edge, Samsung Internet or another browser that supports local HTML files. This showcase contains documentation only.
 
 On mobile, a file manager, OneDrive, an in-app attachment viewer or a document preview may display the editor but block the photo picker. If tapping Add Photo does nothing, choose **Open with** and select a browser. See the [quickstart](docs/QUICKSTART.md) and [mobile troubleshooting](docs/TROUBLESHOOTING.md).
-
-**Release status.** v2.19.1 is the latest accepted version. The v2.20.1 candidate restores desktop controls below the canvas and keeps the unified Publish dock. [Acceptance checks](docs/VALIDATION.md) are pending.
 
 ## Why I built it
 
@@ -23,7 +21,7 @@ Photography does not have to end on a screen. Zine Studio brings together the cr
 ## From photographs to publication
 
 ```mermaid
-flowchart TD
+flowchart LR
  A[Select format] --> B[Curate photos]
  B --> C[Design pages]
  C --> D[Preflight]
@@ -38,7 +36,7 @@ flowchart TD
 - Format-aware thumbnails, retained pages when switching formats and integrated folding instructions.
 - Advisory print preflight, including estimated image DPI and paper requirements.
 - High-resolution PNG/JPEG exports, ZIP packaging and direct reader or print-edition PDFs.
-- Responsive desktop and mobile workspace; unified Publish dock in the current candidate.
+- Responsive desktop and mobile workspace; unified Publish dock in the current release.
 
 ## Publication formats
 
@@ -58,19 +56,19 @@ Start with one sheet of US Letter paper. Arrange the pages in reading order. The
 
 1. Save the editable project and preview the spreads.
 2. Turn on the cut and fold guides, then save a PDF proof. Check that all eight panels fit on one sheet.
-3. Print one side, make the center slit and fold using the [illustrated folding guide](docs/Folding_Guide.pdf).
+3. Print one side, make the center slit and fold using the [illustrated folding guide](docs/MINI_ZINE_FOLDING.md).
 4. Read the folded copy from cover to cover. Check page order, caption placement and any QR code before printing more copies.
 
 ## Documentation
 
 - [Features](docs/FEATURES.md) · [Architecture](docs/ARCHITECTURE.md)
 - [Quickstart](docs/QUICKSTART.md) · [Publishing workflow](docs/PUBLISHING.md)
-- [Troubleshooting](docs/TROUBLESHOOTING.md) · [Folding guide (PDF)](docs/Folding_Guide.pdf)
+- [Troubleshooting](docs/TROUBLESHOOTING.md) · [Mini-zine folding layout](docs/MINI_ZINE_FOLDING.md)
 - [Release history](CHANGELOG.md) · [Validation](docs/VALIDATION.md) · [Roadmap](ROADMAP.md)
 
-## Source availability
+## Status and availability
 
-This repository is a portfolio showcase, not a download or source distribution. The application is intentionally excluded. No open-source license is granted by this showcase. Public documentation can still be copied or forked.
+v2.20.2 is the latest accepted baseline. v2.20.2 retains the restored desktop workspace and consolidated Publish dock from v2.20.1, and revises the eight-page mini-zine print arrangement to place the covers at the left of the bottom row. All eight mini-zine acceptance tests passed, including physical folding, correct reading order, easier folding and export parity. Full workspace regression results were not separately submitted. This repository is a portfolio showcase, not a download or source distribution. The application is intentionally excluded. No open-source license is granted by this showcase. Public documentation can still be copied or forked.
 
 ---
 **0xAperture** · Photography × Engineering

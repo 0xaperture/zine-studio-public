@@ -11,3 +11,5 @@
 Use 300 DPI as a practical default; 150 and 600 DPI are available. Higher export resolution cannot recover original image detail. PDF uses JPEG-compressed raster pages; quality settings balance size and fidelity. Optional cut/fold guides are available for print output.
 
 Preflight estimates effective DPI, checks blank pages, margins, QR size and spread consistency, and summarizes page and paper counts. It does not block printing or guarantee physical quality. Print at 100% actual size, check duplex orientation and scan QR codes on a proof. Follow the integrated format-specific folding guide.
+
+For the v2.20.2 mini-zine release, see the [revised folding layout](MINI_ZINE_FOLDING.md). Print a numbered proof before printing photographs.
