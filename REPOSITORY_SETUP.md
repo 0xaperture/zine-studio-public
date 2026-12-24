@@ -1,6 +1,6 @@
 # Updating the public showcase
 
-Target: `0xaperture/zine-studio-public`. Suggested branch: `showcase-v2.20.1`.
+Target: `0xaperture/zine-studio-public`. Suggested branch: `showcase-v2.20.2` (or update the existing showcase branch if appropriate). Record v2.20.2 as accepted, with 8/8 mini-zine tests passed.
 
 Suggested description: Offline-first photography zine design and publishing workspace by 0xAperture — creative layouts, print preflight, high-resolution exports and handmade publications.
 

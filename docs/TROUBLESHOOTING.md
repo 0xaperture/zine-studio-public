@@ -18,6 +18,6 @@ A preview can show the editor without allowing file selection. Save any work you
 | Editor and print page counts differ | Editor counts logical pages; print counts imposed sides |
 | QR does not scan | Verify URL, size, contrast and printed proof |
 | Printed size differs | Select actual size (100%), correct paper and duplex settings |
-| Candidate layout is unsuitable | Keep and use the accepted v2.19.1 baseline; report device, browser, format and reproduction steps |
+| Candidate layout is unsuitable | Keep and use the accepted v2.20.2 baseline; report device, browser, format and reproduction steps |
 
 Back up project files before switching versions. Do not publish project files containing private images or metadata.
