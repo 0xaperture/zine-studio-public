@@ -6,7 +6,7 @@
 
 An offline-first photography publishing workspace for turning photographs and stories into printable, handmade zines.
 
-![Accepted release](https://img.shields.io/badge/accepted-v2.20.3-35694b) ![Platform](https://img.shields.io/badge/platform-browser-555)
+**Accepted release** [v2.20.3](docs/VALIDATION.md) · **Platform** Browser
 
 ## Getting started
 
