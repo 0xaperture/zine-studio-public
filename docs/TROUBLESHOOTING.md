@@ -16,9 +16,14 @@ A preview can show the editor without allowing file selection. Save any work you
 | Large export fails | Try 300 or 150 DPI, lower JPEG quality or export fewer pages |
 | Font looks different | Check local font availability and fallback rendering |
 | Editor and print page counts differ | Editor counts logical pages; print counts imposed sides |
+| Mini-zine folds in the wrong order | Check that the top row is 7, 6, 5, 4 upside down and bottom row 8, 1, 2, 3 upright; cut only the center slit; use the current folding guide |
+| Quarter Letter duplicates appear | Expected: the imposed sheet makes two identical sets; cut across the center and keep each set separate |
+| Duplex reverse is upside down | Check paper orientation and flip setting on a numbered proof; avoid printer booklet mode |
 | QR does not scan | Verify URL, size, contrast and printed proof |
 | Printed size differs | Select actual size (100%), correct paper and duplex settings |
 | Browser tab retains old project title | Use v2.20.3; create, rename or reopen a project and verify the tab title updates |
 | Candidate layout is unsuitable | Keep and use the accepted v2.20.3 baseline; report device, browser, format and reproduction steps |
 
 Back up project files before switching versions. Do not publish project files containing private images or metadata.
+
+See the [current folding guide (PDF)](Folding_Guide.pdf) and [publishing workflow](PUBLISHING.md) for format-specific printing.

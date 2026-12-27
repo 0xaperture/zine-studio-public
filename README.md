@@ -61,6 +61,8 @@ Start with one sheet of US Letter paper. Arrange the pages in reading order. The
 
 ## Documentation
 
+- [Folding guide for all five formats (PDF)](docs/Folding_Guide.pdf)
+
 - [Features](docs/FEATURES.md) · [Architecture](docs/ARCHITECTURE.md)
 - [Quickstart](docs/QUICKSTART.md) · [Publishing workflow](docs/PUBLISHING.md)
 - [Troubleshooting](docs/TROUBLESHOOTING.md) · [Mini-zine folding layout](docs/MINI_ZINE_FOLDING.md)
