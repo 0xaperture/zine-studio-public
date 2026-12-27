@@ -4,6 +4,7 @@ Selected milestones; acceptance refers to reported user testing, not independent
 
 | Version | Changes | Status |
 |---|---|---|
+| 2.20.3 | Browser tab title synchronization for new, renamed and reopened projects, empty titles and return from printing | Accepted; 7/7 title tests passed |
 | 2.20.2 | Revised mini-zine print imposition and integrated folding diagram | Accepted; 8/8 mini-zine acceptance tests passed |
 | 2.20.1 | Restored desktop controls below canvas; retained workspace optimizations | Superseded candidate; acceptance not recorded |
 | 2.20 | Unified Publish dock, compact toolbar, collapsible panels | Superseded candidate |

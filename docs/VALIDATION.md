@@ -19,4 +19,18 @@ No independent cross-browser, accessibility, security or physical print certific
 | Physical folding produces correct reading order | Pass |
 | New arrangement is easier to fold | Pass |
 
-No failures reported. v2.20.2 is the accepted baseline for the next milestone. These results cover the submitted mini-zine checklist; the separate full workspace regression checklist remains unreported.
+No failures reported. v2.20.2 was the accepted baseline before v2.20.3. These results cover the submitted mini-zine checklist; the separate full workspace regression checklist remains unreported.
+
+## v2.20.3 — accepted (7/7)
+
+| User acceptance criterion | Result |
+|---|---|
+| Version displays v2.20.3 | Pass |
+| New Zine resets browser title | Pass |
+| Renaming a project updates browser title immediately | Pass |
+| Opening a saved project updates browser title | Pass |
+| Empty project title displays Untitled zine | Pass |
+| Browser title remains correct after printing | Pass |
+| Behavior is consistent on desktop and mobile | Pass |
+
+All seven reported tests passed, including the separately submitted final empty-title test. No failures or pending tests in this checklist. v2.20.3 is the accepted regression baseline for v2.21 Undo/Redo. These results do not establish completion of the separate workspace regression checklist.
