@@ -12,4 +12,4 @@ Use 300 DPI as a practical default; 150 and 600 DPI are available. Higher export
 
 Preflight estimates effective DPI, checks blank pages, margins, QR size and spread consistency, and summarizes page and paper counts. It does not block printing or guarantee physical quality. Print at 100% actual size, check duplex orientation and scan QR codes on a proof. Follow the integrated format-specific folding guide.
 
-For the v2.20.2 mini-zine release, see the [revised folding layout](MINI_ZINE_FOLDING.md). Print a numbered proof before printing photographs.
+For the mini-zine layout introduced in v2.20.2 and retained in v2.20.3, see the [revised folding layout](MINI_ZINE_FOLDING.md). Print a numbered proof before printing photographs.

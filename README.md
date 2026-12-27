@@ -6,7 +6,7 @@
 
 An offline-first photography publishing workspace for turning photographs and stories into printable, handmade zines.
 
-![Accepted release](https://img.shields.io/badge/accepted-v2.20.2-35694b) ![Platform](https://img.shields.io/badge/platform-browser-555)
+![Accepted release](https://img.shields.io/badge/accepted-v2.20.3-35694b) ![Platform](https://img.shields.io/badge/platform-browser-555)
 
 ## Getting started
 
@@ -68,7 +68,7 @@ Start with one sheet of US Letter paper. Arrange the pages in reading order. The
 
 ## Status and availability
 
-v2.20.2 is the latest accepted baseline. v2.20.2 retains the restored desktop workspace and consolidated Publish dock from v2.20.1, and revises the eight-page mini-zine print arrangement to place the covers at the left of the bottom row. All eight mini-zine acceptance tests passed, including physical folding, correct reading order, easier folding and export parity. Full workspace regression results were not separately submitted. This repository is a portfolio showcase, not a download or source distribution. The application is intentionally excluded. No open-source license is granted by this showcase. Public documentation can still be copied or forked.
+v2.20.3 is the latest accepted baseline. All seven browser title synchronization acceptance tests passed, including new projects, renaming, reopening, empty titles, printing and desktop/mobile consistency. The preceding v2.20.2 release retains the restored desktop workspace and consolidated Publish dock from v2.20.1, and revises the eight-page mini-zine print arrangement to place the covers at the left of the bottom row. All eight mini-zine acceptance tests passed, including physical folding, correct reading order, easier folding and export parity. Full workspace regression results were not separately submitted. This repository is a portfolio showcase, not a download or source distribution. The application is intentionally excluded. No open-source license is granted by this showcase. Public documentation can still be copied or forked.
 
 ---
 **0xAperture** · Photography × Engineering
