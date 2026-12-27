@@ -34,3 +34,7 @@ No failures reported. v2.20.2 was the accepted baseline before v2.20.3. These re
 | Behavior is consistent on desktop and mobile | Pass |
 
 All seven reported tests passed, including the separately submitted final empty-title test. No failures or pending tests in this checklist. v2.20.3 is the accepted regression baseline for v2.21 Undo/Redo. These results do not establish completion of the separate workspace regression checklist.
+
+## Documentation refresh — December 27, 2026
+
+The public showcase includes a revised, branded [folding guide (PDF)](Folding_Guide.pdf) covering all five formats and the accepted mini-zine imposition. The guide was checked against the accepted v2.20.3 application instructions and the rendered PDF was visually reviewed. The previous standalone PDF diagram has been superseded. This is a documentation refresh, not a new application release or a new physical print acceptance test.

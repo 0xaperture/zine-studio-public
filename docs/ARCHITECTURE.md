@@ -1,4 +1,4 @@
-# Architecture
+# Architecture — v2.20.3
 
 Standalone HTML, CSS and JavaScript run in a full browser. No dedicated server is required for the core workflow. The diagram describes logical responsibilities, not separate deployed services.
 
@@ -11,6 +11,7 @@ flowchart TD
  R --> V[Canvas and thumbnails]
  R --> P[Print imposition]
  S --> C[Advisory preflight]
+ S --> G[Format-specific folding guide]
  R --> X[Raster export]
  P --> X
  X --> Z[PNG JPEG ZIP]
@@ -28,3 +29,9 @@ The browser document title reflects current project metadata, with the applicati
 ## Tradeoffs
 
 Raster PDF text is not selectable. Fonts may depend on local availability. High-resolution exports consume memory; a 42-megapixel per-image guard is used. Browser download behavior, font rendering and printer scaling vary. Project and digital HTML files may contain embedded personal photographs. No independent security audit is claimed.
+
+## Print versus reader rendering
+
+Reader outputs preserve logical page order. Print outputs use format-specific imposition, shared by print preview and imposed exports. Mini-zine uses the accepted 7, 6, 5, 4 (rotated) / 8, 1, 2, 3 (upright) arrangement. Other formats generate booklet pairs with padding as needed; Quarter Letter repeats the pair on the top and bottom of a Letter sheet.
+
+The built-in guide selects instructions based on publication format. The separate [PDF folding guide](Folding_Guide.pdf) documents these arrangements for the public showcase without distributing the underlying application.
